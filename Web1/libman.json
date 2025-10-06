@@ -1,0 +1,11 @@
+{
+  "version": "3.0",
+  "defaultProvider": "jsdelivr",
+  "defaultDestination": "lib/[Name]",
+  "libraries": [
+    {
+      "library": "knockout@3.5.0",
+      "provider": "cdnjs"
+    }
+  ]
+}
